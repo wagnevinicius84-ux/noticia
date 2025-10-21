@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tragédia em Perdizes: Aluna de Autoescola Causa Acidente Fatal em Faixa de Pedestres</title>
+    <style>
+        /* Estilos Base */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #e9ebee;
+            color: #333;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            background: #fff;
+            padding: 20px 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+
+        /* Cabeçalho Principal (Marca) */
+        .top-header {
+            background: #d32f2f;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .top-header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Barra de Navegação Fictícia */
+        .navbar {
+            background-color: #444;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .navbar a {
+            float: left;
+            display: block;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 1em;
+            text-transform: uppercase;
+        }
+
+        .navbar a:hover {
+            background-color: #555;
+            color: white;
+        }
+
+        /* Área de Conteúdo */
+        .breadcrumb {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .breadcrumb a {
+            color: #d32f2f;
+            text-decoration: none;
+        }
+
+        .news-title {
+            font-size: 2.2em;
+            color: #222;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #d32f2f;
+            padding-bottom: 5px;
+        }
+
+        .news-subtitle {
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .author-date {
+            font-size: 0.9em;
+            color: #777;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Botões de Compartilhamento */
+        .social-share {
+            font-size: 0.9em;
+        }
+
+        .social-share span {
+            margin-left: 10px;
+            color: #d32f2f;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Imagem Principal (do acidente) */
+        .main-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-caption {
+            font-size: 0.8em;
+            color: #666;
+            text-align: center;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        /* Imagem da Suspeita */
+        .suspect-image-container {
+            float: right;
+            margin-left: 20px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            padding: 5px;
+            background-color: #fff;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 3px;
+            max-width: 250px;
+        }
+
+        /* Imagem das Vítimas */
+        .victim-image-container {
+            float: left;
+            margin-right: 20px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            padding: 5px;
+            background-color: #fff;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 3px;
+            max-width: 250px;
+        }
+
+
+        .suspect-image,
+        .victim-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 2px;
+        }
+
+        .suspect-image-caption,
+        .victim-image-caption {
+            font-size: 0.75em;
+            color: #666;
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        /* Texto */
+        .news-content p {
+            margin-bottom: 1.5em;
+            text-align: justify;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #d32f2f;
+        }
+
+        .quote {
+            background-color: #fcebeb;
+            border-left: 5px solid #d32f2f;
+            padding: 15px;
+            margin: 30px 0;
+            font-style: italic;
+        }
+
+        /* Notícias Relacionadas */
+        .related-news {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ccc;
+            clear: both;
+            /* Garante que não flutua */
+        }
+
+        .related-news h3 {
+            color: #d32f2f;
+            border-bottom: 1px solid #d32f2f;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .related-news ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .related-news li {
+            margin-bottom: 10px;
+        }
+
+        .related-news a {
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .related-news a:hover {
+            color: #d32f2f;
+            text-decoration: underline;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #777;
+            border-top: 1px solid #ccc;
+            margin-top: 30px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 15px;
+            }
+
+            .news-title {
+                font-size: 1.8em;
+            }
+
+            .navbar a {
+                float: none;
+                text-align: left;
+            }
+
+            .suspect-image-container,
+            .victim-image-container {
+                float: none;
+                margin: 20px auto;
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="top-header">
+            <h1>ALERTA TRÂNSITO</h1>
+        </header>
+
+        <div class="navbar">
+            <a href="#">HOME</a>
+            <a href="#">PERDIZES</a>
+            <a href="#">TRÂNSITO</a>
+            <a href="#">POLÍCIA</a>
+            <a href="#">CONTATO</a>
+        </div>
+
+        <div class="breadcrumb">
+            <a href="#">Home</a> &gt; <a href="#">Perdizes</a> &gt; <strong>Tragédia</strong>
+        </div>
+
+        <h1 class="news-title">Tragédia Choca Perdizes: Aluna de Autoescola Causa Acidente Fatal em Faixa de Pedestres
+        </h1>
+        <h2 class="news-subtitle">Uma pessoa morre e duas ficam gravemente feridas após veículo em treinamento avançar
+            sobre a faixa de pedestres na Avenida Sumaré.</h2>
+
+        <div class="author-date">
+            <span>Por <strong>Reportagem de Emergência</strong> | <time datetime="2025-10-21">21 de Outubro de
+                    2025</time> às 11:15
+                (Atualizado)</span>
+            <span class="social-share">Compartilhe: <span>Facebook</span> <span>Twitter</span>
+                <span>WhatsApp</span></span>
+        </div>
+
+        <img src="img/carro.jpg" alt="Carro de Autoescola após acidente" class="main-image">
+        <p class="image-caption">O veículo de instrução, um modelo [Marca/Modelo Fictício] da Autoescola [Nome
+            Fictício], foi apreendido para perícia. (Foto: Arquivo Policial)</p>
+
+        <div class="news-content">
+            <p><span class="highlight">PERDIZES</span> – A tranquilidade do bairro foi rompida na manhã de hoje por uma
+                tragédia no trânsito. Um carro de autoescola, ocupado por uma aluna em aula prática e seu instrutor,
+                perdeu o controle ao se aproximar de um cruzamento na movimentada Avenida Sumaré e <span
+                    class="highlight">avançou descontroladamente sobre a faixa de pedestres</span>.</p>
+
+            <div class="victim-image-container">
+                <img src="img/vitmas.jpeg" alt="Foto do casal Natanael e Natália" class="victim-image">
+                <p class="victim-image-caption">O casal *Natanael* e *Natália* foi vítima do acidente. (Foto: Redes
+                    Sociais)</p>
+            </div>
+            <p>O acidente, ocorrido por volta das 10h30, resultou na morte imediata de *Natanael* e deixou sua esposa,
+                *Natália, gravemente ferida, além de uma terceira pessoa que também foi socorrida. **Natália*
+                encaminhadas para o Hospital da Santa Casa.</p>
+
+            <p>Segundo testemunhas, o veículo, que realizava uma manobra de conversão, <span class="highlight">acelerou
+                    bruscamente em vez de frear</span>, atingindo o casal e os outros pedestres que iniciavam a
+                travessia com o sinal
+                aberto. O instrutor, que estava no banco do passageiro, não conseguiu acionar os freios de segurança a
+                tempo.</p>
+
+            <div class="quote">
+                <p>"Foi um caos. O carro veio muito rápido, sem frear, e atingiu as pessoas na faixa. O barulho foi
+                    horrível. É revoltante que uma aula de direção tenha terminado em morte."</p>
+                <p>– Pedro Santos, comerciante e testemunha ocular.</p>
+            </div>
+
+            <h3 class="news-title" style="font-size: 1.8em; border: none; padding-left: 0;">Suspeita e Investigação
+                Policial</h3>
+
+            <div class="suspect-image-container">
+                <img src="img/supeita.jpeg" alt="Foto da suspeita Stefany Luiza" class="suspect-image">
+                <p class="suspect-image-caption">Stefany Luiza, a Rainha da Cidade 2024, após a delegacia. (Foto:
+                    Arquivo Pessoal/Redes Sociais)</p>
+            </div>
+
+            <p>A aluna ao volante foi identificada como <strong>Stefany Luiza</strong>, e o caso ganhou contornos
+                adicionais após fontes
+                da Polícia Civil confirmarem que ela é a mesma jovem que venceu o concurso <strong>Rainha da Cidade em
+                    2024</strong>.
+                O choque da comunidade é grande ao ver uma figura pública da cidade envolvida em tal tragédia. As
+                suspeitas preliminares indicam que, além do nervosismo comum de um aluno, a jovem possa ter tido um mal
+                súbito ou sofrido um lapso de atenção grave no momento da manobra.</p>
+
+            <p><strong>Stefany Luiza</strong> e o instrutor foram levados à Delegacia de Perdizes para prestar
+                depoimento e estão em
+                estado de choque. A Polícia Civil abriu inquérito para investigar as causas da perda de controle do
+                veículo, a saúde da aluna e apurar a responsabilidade do instrutor e da autoescola no incidente fatal. O
+                veículo foi apreendido para perícia técnica.</p>
+
+            <p>O Departamento Estadual de Trânsito (Detran) informou que abrirá um processo administrativo para <span
+                    class="highlight">verificar a suspensão das atividades da autoescola</span> e a licença do
+                instrutor. A comunidade de Perdizes lamenta a perda e exige medidas imediatas de segurança para os
+                pedestres do bairro, questionando a forma como as aulas práticas são conduzidas em vias de alto
+                movimento.</p>
+
+        </div>
+
+        <div class="related-news">
+            <h3>Mais Notícias de Perdizes</h3>
+            <ul>
+                <li><a href="#">Moradores pedem reforço na iluminação da Rua Turiassu após assaltos.</a></li>
+                <li><a href="#">Prefeitura promete nova faixa de pedestre elevada na Avenida Sumaré.</a></li>
+                <li><a href="#">Bairro registra aumento no número de multas por excesso de velocidade.</a></li>
+            </ul>
+        </div>
+
+        <footer>
+            &copy; 2025 ALERTA TRÂNSITO. Todos os direitos reservados.
+        </footer>
+    </div>
+</body>
+
+</html>
